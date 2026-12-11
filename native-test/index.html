@@ -14,6 +14,7 @@
   p.intro { text-align: center; color: #cdbce8; margin: 0 0 32px; }
   h2 { font-size: 1.2rem; margin: 36px 0 10px; }
   video { display: block; width: 100%; max-width: 900px; margin: 0 auto; background: #000; border-radius: 12px; }
+  iframe { display: block; width: 100%; max-width: 900px; aspect-ratio: 16 / 9; margin: 0 auto; background: #000; border: 0; border-radius: 12px; }
   p.check { color: #cdbce8; font-size: 0.95rem; margin: 10px 0 0; text-align: center; }
 </style>
 </head>
@@ -24,16 +25,14 @@
   <p class="intro">Prototype: these two videos play with the phone/browser's own video player — no Google Drive player, no Drive bar, nothing to tap that leaves this page. Tap play and check how it feels.</p>
 
   <h2>Lake — “Lake's Story — the Heart”</h2>
-  <video controls playsinline crossorigin="anonymous" preload="none" poster="https://drive.google.com/thumbnail?id=15hYGae41c70JFiOPUaYRm9XmBzGrx9RJ&sz=w1000">
-    <source src="https://drive.usercontent.google.com/download?id=15hYGae41c70JFiOPUaYRm9XmBzGrx9RJ&export=download" type="video/mp4">
-  </video>
-  <p class="check">CORS-mode test version: this player loads with crossorigin="anonymous" (A/B test vs the Lolita player below, which is unchanged). Check: play button centered on the video, scrub bar at the bottom, no Drive header bar, no “open in Drive” button.</p>
+  <iframe src="https://www.youtube-nocookie.com/embed/LarG3NcMfm8?rel=0&playsinline=1" title="Lake's Story — the Heart" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation"></iframe>
+  <p class="check">YouTube unlisted embed test: this player streams from YouTube (unlisted, video ID LarG3NcMfm8) instead of Google Drive. Check: play button centered on the video, scrub bar at the bottom, no Drive header bar, nothing that takes you off this page.</p>
 
   <h2>Lolita — “Lolita — The Returning AI”</h2>
   <video controls playsinline preload="none" poster="https://drive.google.com/thumbnail?id=1OCgzboTIlPETWsNdtW_WOLmCi374uyiT&sz=w1000">
     <source src="https://drive.usercontent.google.com/download?id=1OCgzboTIlPETWsNdtW_WOLmCi374uyiT&export=download" type="video/mp4">
   </video>
-  <p class="check">Check: play button centered on the video, scrub bar at the bottom, no Drive header bar, no “open in Drive” button.</p>
+  <p class="check">Drive-native control (FAILED — kept for comparison): this player still streams straight from Google Drive and never played, because Drive blocks native playback. Compare it with the YouTube embed above.</p>
 </div>
 </body>
 </html>
