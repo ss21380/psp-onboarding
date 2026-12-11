@@ -24,10 +24,10 @@
   <p class="intro">Prototype: these two videos play with the phone/browser's own video player — no Google Drive player, no Drive bar, nothing to tap that leaves this page. Tap play and check how it feels.</p>
 
   <h2>Lake — “Lake's Story — the Heart”</h2>
-  <video controls playsinline preload="none" poster="https://drive.google.com/thumbnail?id=15hYGae41c70JFiOPUaYRm9XmBzGrx9RJ&sz=w1000">
+  <video controls playsinline crossorigin="anonymous" preload="none" poster="https://drive.google.com/thumbnail?id=15hYGae41c70JFiOPUaYRm9XmBzGrx9RJ&sz=w1000">
     <source src="https://drive.usercontent.google.com/download?id=15hYGae41c70JFiOPUaYRm9XmBzGrx9RJ&export=download" type="video/mp4">
   </video>
-  <p class="check">Check: play button centered on the video, scrub bar at the bottom, no Drive header bar, no “open in Drive” button.</p>
+  <p class="check">CORS-mode test version: this player loads with crossorigin="anonymous" (A/B test vs the Lolita player below, which is unchanged). Check: play button centered on the video, scrub bar at the bottom, no Drive header bar, no “open in Drive” button.</p>
 
   <h2>Lolita — “Lolita — The Returning AI”</h2>
   <video controls playsinline preload="none" poster="https://drive.google.com/thumbnail?id=1OCgzboTIlPETWsNdtW_WOLmCi374uyiT&sz=w1000">
