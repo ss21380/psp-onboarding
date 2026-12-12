@@ -170,7 +170,7 @@ details.dd nav a:hover{color:var(--ice-bright);background:rgba(255,122,51,.1)}
 </div></section>
 <section class="view" id="view-walkthrough" hidden>
 <div class="act-banner"><div class="act-k">Act I</div><h3>The Story</h3><p>Who you are in this — Lolita, Lollibot, and the crew and city around you. Start at the front door.</p></div>
-<div class="front-door" id="front-door"><span class="fd-k">★ THE STORY — START HERE</span><h3>Lolita — the Returning AI</h3><p>Your story explainer, first — who Lolita is, the AI the Ape rebuilt to be good, and how you switch: human Lolita, Lollibot, and the other personas. This is a story about a fictional AI — and it is the door into everything below.</p><ul class="ch-files"><li><a class="wvid" data-vid="1OCgzboTIlPETWsNdtW_WOLmCi374uyiT" tabindex="0" role="button"><span class="k">▶ Watch</span>Lolita — The Returning AI — Your Story <span class="rt">4:31</span></a><a class="orig-link" href="#files">Original in Your Files ↓</a></li></ul></div><article class="chapter" id="step-00">
+<div class="front-door" id="front-door"><span class="fd-k">★ THE STORY — START HERE</span><h3>Lolita — the Returning AI</h3><p>Your story explainer, first — who Lolita is, the AI the Ape rebuilt to be good, and how you switch: human Lolita, Lollibot, and the other personas. This is a story about a fictional AI — and it is the door into everything below.</p><ul class="ch-files"><li><a class="wvid" data-vid="1OCgzboTIlPETWsNdtW_WOLmCi374uyiT" data-yt="YmyW7GS-ItY" tabindex="0" role="button"><span class="k">▶ Watch</span>Lolita — The Returning AI — Your Story <span class="rt">4:31</span></a><a class="orig-link" href="#files">Original in Your Files ↓</a></li></ul></div><article class="chapter" id="step-00">
 <div class="ch-head"><span class="ch-num">00</span><div><h3>Start Here — Your Activation</h3><p>Eight seconds that light your colour. Watch this first — it is the signal finding you in Zone 6, SoHo.</p></div></div>
 <ul class="ch-files"><li><a class="wvid" data-vid="1BK4r_ZGhMSI__dgWPTV93PKu1o-dFvsC" tabindex="0" role="button"><span class="k">▶ Watch</span><span class="badge">★ Key piece</span>Your Activation — Lolita, the Sacral <span class="rt">0:08</span></a><a class="orig-link" href="#files">Original in Your Files ↓</a></li></ul>
 </article><article class="chapter" id="step-08a">
@@ -324,7 +324,7 @@ var li=a.parentNode;
 if(li.querySelector(".ivid")){closeInline(li,a);return;}
 var wrap=document.createElement("div");wrap.className="ivid";
 var fr=document.createElement("div");fr.className="ivid-frame";
-var ifr=document.createElement("iframe");ifr.src="https://drive.google.com/file/d/"+a.dataset.vid+"/preview";ifr.setAttribute("allow","autoplay; fullscreen");ifr.setAttribute("allowfullscreen","");ifr.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");ifr.title="Video player";
+var ifr=document.createElement("iframe");if(a.dataset.yt){ifr.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?rel=0&playsinline=1";}else{ifr.src="https://drive.google.com/file/d/"+a.dataset.vid+"/preview";}ifr.setAttribute("allow","autoplay; fullscreen");ifr.setAttribute("allowfullscreen","");ifr.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");ifr.title="Video player";
 fr.appendChild(ifr);wrap.appendChild(fr);
 var b=document.createElement("button");b.type="button";b.className="ivid-close";b.innerHTML="&#10005; Close";wrap.appendChild(b);
 b.addEventListener("click",function(ev){ev.preventDefault();ev.stopPropagation();closeInline(li,a);a.focus();});
