@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Bae Cafe — Moe | Pineapple Street Pirates</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root { --ink:#17110d; --paper:#fdf6ec; --gold:#f2a007; --ember:#e4572e; --plum:#3b0a63; --pink:#ff5d8f; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--ink); color:var(--paper); }
+  nav { display:flex; gap:4px; flex-wrap:wrap; background:#0c0906; border-bottom:3px solid var(--gold); padding:10px 16px; position:sticky; top:0; z-index:10; }
+  nav a { color:#cdbfa8; text-decoration:none; font-family:Verdana, sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; padding:8px 14px; border-radius:20px; }
+  nav a.active { background:var(--gold); color:#17110d; font-weight:bold; }
+  .hero { position:relative; text-align:center; }
+  .hero img { width:100%; max-height:560px; object-fit:cover; display:block; opacity:.92; }
+  .hero .title { position:absolute; inset:auto 0 0 0; padding:60px 16px 26px; background:linear-gradient(transparent, rgba(10,6,3,.94)); }
+  h1 { font-size:clamp(38px, 7vw, 74px); letter-spacing:4px; color:#fff; text-shadow:0 3px 0 var(--ember), 0 6px 22px #000; }
+  .tagline { font-style:italic; font-size:clamp(16px,2.6vw,24px); color:var(--gold); margin-top:6px; }
+  .kicker { font-family:Verdana, sans-serif; font-size:12px; letter-spacing:4px; text-transform:uppercase; color:var(--pink); }
+  section { max-width:1060px; margin:0 auto; padding:44px 20px 8px; }
+  h2 { font-size:clamp(26px,4vw,38px); letter-spacing:2px; color:var(--gold); border-bottom:2px solid #3a2c1c; padding-bottom:10px; margin-bottom:18px; }
+  p { font-size:17px; line-height:1.65; margin-bottom:14px; color:#f3e8d5; }
+  .modes { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 8px; }
+  .mode { background:#241a10; border:1px solid #4a3517; border-top:5px solid var(--gold); padding:18px; border-radius:6px; }
+  .mode h3 { color:#fff; font-size:20px; margin-bottom:6px; }
+  .mode .hrs { font-family:Verdana,sans-serif; font-size:11px; letter-spacing:2px; color:var(--pink); text-transform:uppercase; }
+  .mode p { font-size:15px; margin-top:8px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin:16px 0; }
+  .stat { flex:1 1 180px; background:#241a10; border:1px solid #4a3517; padding:16px; text-align:center; border-radius:6px; }
+  .stat b { display:block; font-size:26px; color:var(--gold); }
+  .stat span { font-family:Verdana,sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#cdbfa8; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; }
+  .card { background:#241a10; border:1px solid #4a3517; border-radius:6px; overflow:hidden; }
+  .card img { width:100%; height:210px; object-fit:cover; display:block; }
+  .card figcaption { padding:12px 14px; }
+  .card strong { display:block; color:#fff; font-size:17px; margin-bottom:4px; }
+  .card span { font-size:14px; color:#d9c9ab; line-height:1.45; }
+  .split { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; align-items:start; }
+  .split img { width:100%; border-radius:6px; border:1px solid #4a3517; }
+  .market { background:linear-gradient(160deg, #2b0a1e, #17110d 65%); border:1px solid var(--pink); border-radius:8px; padding:28px; margin-top:10px; }
+  .market h2 { border-color:#5c2140; }
+  .btn { display:inline-block; background:var(--ember); color:#fff; font-family:Verdana,sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; text-decoration:none; padding:13px 22px; border-radius:26px; margin-top:8px; }
+  footer { text-align:center; padding:38px 16px 46px; color:#8d7c62; font-size:13px; font-family:Verdana,sans-serif; letter-spacing:1px; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="#">Home</a><a href="#">The Crew</a><a href="#">Wanted</a><a href="#">Shows</a>
+  <a href="#" class="active">Moe — Anime Bae Cafe</a><a href="#">Allies</a>
+</nav>
+
+<div class="hero">
+  <img src="assets/img-01.jpg" alt="Anime beignets at the waterfront">
+  <div class="title">
+    <div class="kicker">A Pineapple Street Pirates Ally · Moe “Mr Sophisticated” Presents</div>
+    <h1>ANIME BAE CAFE</h1>
+    <div class="tagline">Where fantasy flirts with reality.</div>
+  </div>
+</div>
+
+<section>
+  <h2>The Concept</h2>
+  <p>Anime Bae Cafe is Moe's anime-themed hospitality play: a dead K-Town asset brought back to life. The plan repositions the former Korean BBQ and karaoke bar <strong>Midnight Seoul — 32 W 32nd Street, K-Town, Manhattan</strong> — a two-story property sitting vacant since 2021 — into NYC's first mainstream anime lifestyle venue, in the middle of one of the city's most reliable nightlife and dessert-café corridors.</p>
+  <p>One room, three shifts a day. The venue runs three modes, capturing revenue across every demand cycle instead of just dinner:</p>
+  <div class="modes">
+    <div class="mode"><div class="hrs">Day Mode · 8 AM – 5 PM</div><h3>The Café</h3><p>Soft anime visuals, pastel colors, lo-fi on the speakers. Matcha, espresso, boba, themed pastries, bento boxes, high-speed Wi-Fi, co-working seating and Creator Pods for content and private work.</p></div>
+    <div class="mode"><div class="hrs">Evening Mode · 5 PM – 9 PM</div><h3>The Lounge</h3><p>Warm lighting, anime projections, cosplay-inspired service. Themed cocktails and the full beignet board — the room shifts from workspace to date-night destination.</p></div>
+    <div class="mode"><div class="hrs">Night Mode · Late</div><h3>The Mini-Club</h3><p>The lights drop and the two-story space goes full nightlife — events, fandom nights, and a late crowd in a corridor that stays active until 4 AM on weekends.</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>$34.5B</b><span>Global anime industry, 2024</span></div>
+    <div class="stat"><b>$115–145K</b><span>Estimated monthly revenue potential</span></div>
+    <div class="stat"><b>18–22 mo</b><span>Projected break-even</span></div>
+    <div class="stat"><b>Zero</b><span>Anime café-lounge-club hybrids in Manhattan</span></div>
+  </div>
+  <p>The model layers food and drink with events, memberships, merchandise, and private bookings — built to scale from a New York flagship into a multi-city brand. The full plan — market analysis, K-Town micro-market, guest experience, and financials — is in the investor business plan:</p>
+  <a class="btn" href="Anime-Bae-Cafe-Investor-Business-Plan.pdf">Read the Investor Business Plan (PDF)</a>
+</section>
+
+<section>
+  <h2>The Beignet Board</h2>
+  <p>The signature menu: anime beignets — character energy you can eat. Every plate is a theme, every theme is a photo, every photo is marketing that makes itself. Plus themed drinks, and the Originals for the purists.</p>
+  <div class="grid">
+<figure class="card"><img src="assets/img-02.jpg" alt="Golden Gengar beignet concept art"><figcaption><strong>Golden Gengar</strong><span>The signature. A golden Gengar beignet straight out of the shadows.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-03.jpg" alt="Chopper Topper beignet concept art"><figcaption><strong>Chopper Topper</strong><span>The doctor is in — and he's dessert now.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-04.jpg" alt="Sharingan beignet concept art"><figcaption><strong>Sharingan</strong><span>Eat it and see everything. Every layer, every crumb.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-05.jpg" alt="Cherry Blossom beignet concept art"><figcaption><strong>Cherry Blossom</strong><span>Sakura season, powdered and plated.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-06.jpg" alt="Sailor Moon beignet concept art"><figcaption><strong>Sailor Moon</strong><span>In the name of the moon — brunch is served.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-07.jpg" alt="Hello Kitty beignet concept art"><figcaption><strong>Hello Kitty</strong><span>The icon herself, café-style.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-08.jpg" alt="Toad Sage beignet concept art"><figcaption><strong>Toad Sage</strong><span>Legendary status. Legendary sugar.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-09.jpg" alt="Thousand Sunny Boat beignet concept art"><figcaption><strong>Thousand Sunny Boat</strong><span>A savory beignet boat built for a crew that eats like pirates.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-10.jpg" alt="The Duo beignet concept art"><figcaption><strong>The Duo</strong><span>Two-up. Built to share — or not.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-11.jpg" alt="Sweet Trio beignet concept art"><figcaption><strong>Sweet Trio</strong><span>Three flavors deep. The full opening hand.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-12.jpg" alt="Beignets & Drinks beignet concept art"><figcaption><strong>Beignets & Drinks</strong><span>The pairing menu: themed drinks built to match the plate.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-13.jpg" alt="Pineapple Street Pirate beignet concept art"><figcaption><strong>Pineapple Street Pirate</strong><span>The PSP house special. Crew colors, café form.</span></figcaption></figure>
+<figure class="card"><img src="assets/img-14.jpg" alt="The Menu beignet concept art"><figcaption><strong>The Menu</strong><span>The board, updated — beignets, drinks, and the Originals.</span></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Pop-Ups, Carts & Private Events</h2>
+  <div class="split">
+    <div>
+      <p>The café doesn't wait for a flagship lease. Anime Bae runs as a pop-up machine right now: daytime pop-ups, evening pop-ups, and a street cart format built for corners like SoHo — plus private events and weddings, where the full character-energy treatment takes over somebody else's big night.</p>
+      <p>That's the PSP way in: Moe supplies both sides of a versus pop-up. Pirates on one side, the Kingpin's café on the other, and the whole street eats.</p>
+      <img src="assets/img-15.jpg" alt="Anime beignet pop-up art">
+    </div>
+    <div>
+      <img src="assets/img-16.jpg" alt="Anime Bae Cafe daytime pop-up" style="margin-bottom:14px;">
+      <img src="assets/img-17.jpg" alt="Anime Bae Cafe evening pop-up" style="margin-bottom:14px;">
+      <img src="assets/img-18.jpg" alt="Anime Bae Cafe SoHo cart">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="market">
+    <div class="kicker">The Market · Flushing, Queens</div>
+    <h2>The Tradition Just Landed. We Bring the Twist.</h2>
+    <p>Maid cafés are <strong>enormous in Japan</strong> — a full-blown hospitality institution out of Akihabara: the maid outfits, the “Moe Moe Kyun” rituals over your food, the stage songs, the whole ceremony. In the United States? Almost nonexistent. A handful of pop-ups, nothing with roots.</p>
+    <p>That's changing right now. Japanese pop culture is surging in America — anime is mainstream, conventions sell out, the audience is already built — and the concept is finally being introduced to New York. A traditional Japanese maid café is opening its doors in <strong>Flushing, Queens: Chuanyue Bar, 38-12 Northern Blvd</strong>, running classic-format maid café events — including a Christmas Maid Café &amp; Cosplay Social on December 20, 2026. Maid outfits. Food rituals. Stage songs. The real Akihabara format, faithfully imported.</p>
+    <p>And that's exactly how it should start. The first movers keep it traditional — nobody's going to disrupt a format the audience is just meeting for the first time. They do the work of building the category: they teach New York what a maid café is, and they gather the crowd.</p>
+    <p><strong>Then we disrupt it.</strong> Anime Bae Cafe takes the space the traditional players are creating and twists it: not just maids — full anime-character energy. Character lookalikes and themes across the whole fandom universe. Anime beignets and themed drinks instead of the standard menu. Pop-ups that move around the city, private events and weddings, and a nightlife mode the traditional format never touches.</p>
+    <p>They import the tradition. We make it ours. That's the opening — and Moe's already standing in it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Meet Moe — The Kingpin</h2>
+  <div class="split">
+    <img src="assets/img-19.jpg" alt="The Kingpin silhouette">
+    <div>
+      <p><strong>Moe — “Mr Sophisticated.”</strong> In the PSP world he's the Kingpin: a big boss behind the scenes, low-key running New York under multiple identities, good guy who steps into dangerous businesses to control them from the inside. Rick Ross presence, Shikamaru brain. His cover on the street? Food trucks and a hot dog stand — a double life that happens to serve the best beignets in the five boroughs.</p>
+      <p>Moe is an independent ally of the Pineapple Street Pirates — his own boss, not crew, not Final Seven. In-story he's the investor and supporter who can supply both sides of a versus pop-up, which is exactly why Anime Bae Cafe lives on this site: when the Pirates pop out, the Kingpin feeds the crowd.</p>
+      <p>His named gap was never the food — it's the marketing. That's what this page is for.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Real Ones, Real Beignets</h2>
+  <div class="split">
+    <img src="assets/img-20.jpg" alt="Sean and Olivia with Anime Bae Cafe beignets">
+    <div>
+      <p>Not just concept art. Sean and Olivia, on the ground, with the actual beignets — the pop-up is real, the product is real, and the crowd reaction is real.</p>
+      <p>Anime Bae Cafe: daytime café, evening lounge, late-night mini-club, city-wide pop-ups, private events and weddings. Built by Moe. Backed by the Pirates. Coming for the category the traditional cafés are busy introducing.</p>
+      <p><em>Where fantasy flirts with reality.</em></p>
+    </div>
+  </div>
+</section>
+
+<footer>PINEAPPLE STREET PIRATES · ANIME BAE CAFE — A MOE “MR SOPHISTICATED” VENTURE · ALLY PAGE</footer>
+</body>
+</html>
