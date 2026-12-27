@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sean — CAPTAIN CURLZZZ · Character Select</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:#12081f;color:#f3eaff;margin:0;min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;padding:1.2rem 1rem 2.6rem}
+.back{display:inline-block;color:#cdbcf5;text-decoration:none;font-size:.9rem;margin:0 .9rem .8rem 0}
+.back:hover{color:#fff;text-decoration:underline}
+header{text-align:center;margin-bottom:1rem}
+header .pos{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#ff6b81;font-weight:700}
+h1{font-size:clamp(1.5rem,6vw,2.1rem);margin:.25rem 0 .15rem;letter-spacing:.05em}
+.stair{display:inline-block}.z1,.z2,.z3{display:inline-block}.z2{transform:translateY(-3px)}.z3{transform:translateY(-6px)}
+header p{margin:0;opacity:.8;font-size:.9rem}
+.stage{position:relative;background:#1d0d38;border:2px solid #ff6b81;border-radius:18px;overflow:hidden;box-shadow:0 0 34px rgba(255,107,129,.22)}
+.stage img{display:block;width:100%;height:min(62vh,560px);object-fit:contain;background:#0b0518}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid #ff6b81;background:rgba(18,8,31,.82);color:#fff;font-size:1.35rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.arrow:active{background:#4a1220}
+.arrow.prev{left:.6rem}.arrow.next{right:.6rem}
+.counter{position:absolute;top:.6rem;right:.8rem;background:rgba(18,8,31,.82);border:1px solid #3a1f6e;border-radius:999px;padding:.15rem .6rem;font-size:.78rem}
+.panel{background:#1d0d38;border:1px solid #3a1f6e;border-radius:16px;padding:1.1rem 1.1rem 1.2rem;margin-top:1rem}
+.panel h2{margin:0 0 .2rem;font-size:1.3rem}
+.panel .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#12081f;background:#ffc400;border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem}
+.panel .tag.form{background:#ff6b81;color:#fff}
+.panel ul{margin:.4rem 0 .8rem;padding-left:1.15rem;line-height:1.45}
+.panel .verdict{border-top:1px dashed #a678e8;padding-top:.7rem;font-size:.92rem;line-height:1.5}
+.panel .verdict b{color:#ffc400}
+.pips{display:flex;gap:.5rem;justify-content:center;margin-top:1rem;flex-wrap:wrap}
+.pip{width:44px;height:44px;border-radius:12px;border:1px solid #3a1f6e;background:#2a1650;color:#f3eaff;font-weight:700;cursor:pointer}
+.pip.active{border-color:#ff6b81;background:#4a1220;box-shadow:0 0 0 1px #ff6b81}
+.rule{margin-top:1.4rem;text-align:center;background:#4a1220;border:1px solid #ff6b81;border-radius:12px;padding:.8rem 1rem;font-weight:700}
+.lib{margin-top:1rem;text-align:center;font-size:.85rem;opacity:.75;line-height:1.5}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../">&larr; Character Select</a><a class="back" href="../../">Crew Onboarding home</a>
+<header>
+<div class="pos">Crown &middot; Zone 1 &middot; Pinkish-Red</div>
+<h1>SEAN &mdash; CAPTAIN CURL<span class="stair"><span class="z1">Z</span><span class="z2">Z</span><span class="z3">Z</span></span></h1>
+<p>Same captain, six slots. Arrows, swipe, or keys &mdash; the outfit swaps, the man doesn&rsquo;t.</p>
+</header>
+
+<div class="stage" id="stage">
+<img id="shot" src="" alt="">
+<button class="arrow prev" id="prev" aria-label="Previous outfit">&#8249;</button>
+<button class="arrow next" id="next" aria-label="Next outfit">&#8250;</button>
+<span class="counter" id="counter"></span>
+</div>
+
+<div class="pips" id="pips"></div>
+
+<div class="panel">
+<span class="tag" id="tag"></span>
+<h2 id="slotName"></h2>
+<ul id="breakdown"></ul>
+<div class="verdict" id="verdict"></div>
+</div>
+
+<div class="rule">Sean&rsquo;s standing rule: Sean doesn&rsquo;t do black pants &mdash; blue, gray sweats, or shorts.</div>
+<p class="lib">More of Sean&rsquo;s approved fits live in his outfit library (S-01, S-09, S-10, S-11, S-12, S-16) &mdash; kept, not lost. They join the board as extra slots when Sean says so.</p>
+
+<script>
+var SLOTS=[
+{name:"Street Fit",tag:"Locked Main Outfit",
+img:"https://drive.google.com/thumbnail?id=1CQxqjL2nUQWcxiYkTuBMtnPDczloBCN2&sz=w1200",
+alt:"Sean — CAPTAIN CURLZZZ in his locked street fit: black tee, blue denim shorts, white sneakers, pinkish-red hoodie draped over his shoulders",
+items:["Black t-shirt","Blue denim shorts, above the knee","White sneakers","Silver chain","Pinkish-red hoodie draped over his shoulders","Curls out — no hat"],
+verdict:"Sean locked this as his main outfit on Dec 26, 2026: the best likeness of the set — “what I actually would wear.” A little basic, and one of the best."},
+{name:"Real Jacket — Black Tee + Blue",tag:"The Person",
+img:"https://drive.google.com/thumbnail?id=1Ko4U6X6ni5igAWeJeGiwPdx2G02mRjny&sz=w1200",
+alt:"Sean in his real coral pinkish-red velour zip-up jacket, black t-shirt, medium-blue jeans and straw hat",
+items:["His REAL jacket — coral pinkish-red velour zip-up, smiley pin and chest emblem, worn open","Black t-shirt","Medium-blue jeans","Straw hat","Black boots"],
+verdict:"Built from photos of Sean’s actual jacket — his rule for himself: the jacket on his board has to be HIS jacket, not an invented one."},
+{name:"Real Jacket — White + Blue",tag:"The Person",
+img:"https://drive.google.com/thumbnail?id=1FIdt8zNnEUIix8UVGplJt8s_skFeRsER&sz=w1200",
+alt:"Sean in his real coral pinkish-red velour zip-up jacket, white t-shirt, blue jeans and straw hat",
+items:["His REAL jacket — coral pinkish-red velour zip-up, worn open","White t-shirt","Blue jeans","Straw hat"],
+verdict:"Sean’s own spec, Dec 26, 2026: “Make my pants blue and give me a white t-shirt — that’s a different fit option.” A separate slot, not a replacement."},
+{name:"Poster Fit — Shoulders-Up",tag:"Poster Use Only",
+img:"https://drive.google.com/thumbnail?id=1OYpGH4njE65dwcqqagkqzQnutNQjtqX-&sz=w1200",
+alt:"Sean shoulders-up in the Wanted poster fit: straw hat and long pinkish-red velvet captain coat",
+items:["Straw hat","Long pinkish-red velvet captain coat, silver braid trim","Silver pineapple epaulette","Layered silver chains","Shown shoulders-up — the only part the poster uses"],
+verdict:"Sean rates this one shoulders-up only — that’s all the Wanted poster ever shows. The full-length outfit is retired; the crop is the keeper."},
+{name:"Middle Form",tag:"Form 2 — The Connection",
+img:"https://drive.google.com/thumbnail?id=1jAnZqv8ZDnYoPSeewPeZ8cENbLI7ikf3&sz=w1200",
+alt:"Sean’s middle form: golden pineapple skull with pink curly hair and leaf crown, skyline sunglasses, his real coral jacket, dark-blue jeans, holding a microphone",
+items:["Golden pineapple skull — the spin-off / alternative-logo form","PINK curly hair (never black) with the leaf crown rising behind the hat","Straw hat, tilted","Sunglasses with the NYC skyline reflected","His real coral jacket + black t-shirt","Dark-blue jeans","Microphone in a golden skeleton hand, pineapple pendant"],
+verdict:"The connection form — how strongly Sean connects with his skeleton; the form used when he taps in via the subway. Sean, Dec 26, 2026: “We will keep that for now.”"},
+{name:"Original Skeleton",tag:"Form 3 — Twilight Realm",
+img:"https://drive.google.com/thumbnail?id=136fZs9Kqi708ZG1Uyvhp8nMKF2XQXKmn&sz=w1200",
+alt:"Sean’s original skeleton: golden pineapple skull like the original logo, NYC bandana, one-colour pinkish-red leaf hair, gold chain, dark-blue jeans, crossbones behind him",
+items:["Golden pineapple skull — the original logo, alive","NYC bandana","Hair in ONE colour — pinkish-red leaves. Not bald, no hat, no curls, no mic","Sunglasses with the NYC skyline reflected","One gold chain — a little swag, nothing more","Dark-blue jeans","Crossbones behind him"],
+verdict:"How he ORIGINALLY looks in the Shadow / Twilight Realm — the golden roster skull, not a plain bone skeleton. The skeletons gain life only by bonding with their avatars: us."}
+];
+var i=0;
+var shot=document.getElementById('shot'),tag=document.getElementById('tag'),nm=document.getElementById('slotName'),
+bd=document.getElementById('breakdown'),vd=document.getElementById('verdict'),ct=document.getElementById('counter'),
+pips=document.getElementById('pips');
+SLOTS.forEach(function(s,k){var b=document.createElement('button');b.className='pip';b.textContent='0'+(k+1);b.setAttribute('aria-label',s.name);b.addEventListener('click',function(){show(k)});pips.appendChild(b)});
+function show(k){i=(k+SLOTS.length)%SLOTS.length;var s=SLOTS[i];
+shot.src=s.img;shot.alt=s.alt;tag.textContent=s.tag;if(s.tag.indexOf('Form')===0){tag.className='tag form'}else{tag.className='tag'}
+nm.textContent='0'+(i+1)+' — '+s.name;
+bd.innerHTML=s.items.map(function(t){return '<li>'+t+'</li>'}).join('');
+vd.innerHTML='<b>Sean’s verdict:</b> '+s.verdict;
+ct.textContent=(i+1)+' / '+SLOTS.length;
+var ps=pips.children;for(var j=0;j<ps.length;j++){ps[j].className='pip'+(j===i?' active':'')}}
+document.getElementById('prev').addEventListener('click',function(){show(i-1)});
+document.getElementById('next').addEventListener('click',function(){show(i+1)});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(i-1)}if(e.key==='ArrowRight'){show(i+1)}});
+var x0=null,st=document.getElementById('stage');
+st.addEventListener('touchstart',function(e){x0=e.changedTouches[0].clientX},{passive:true});
+st.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1))}x0=null},{passive:true});
+SLOTS.forEach(function(s){var im=new Image();im.src=s.img});
+show(0);
+</script>
+</div></body></html>
