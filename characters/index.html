@@ -10,14 +10,17 @@ body{font-family:system-ui,sans-serif;background:#12081f;color:#f3eaff;margin:0;
 h1{text-align:center;font-size:clamp(1.7rem,6vw,2.6rem);letter-spacing:.14em;margin:.2rem 0 .3rem;color:#ffc400;text-shadow:0 0 22px rgba(255,196,0,.35)}
 .sub{text-align:center;opacity:.85;margin:0 0 1.8rem}
 h2{font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:#cdbcf5;border-bottom:1px solid #3a1f6e;padding-bottom:.4rem;margin:2rem 0 1rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem}
-.tile{display:flex;flex-direction:column;gap:.3rem;background:#1d0d38;border:1px solid #3a1f6e;border-top:5px solid var(--acc);border-radius:14px;padding:1rem .9rem 1.1rem;text-decoration:none;color:#f3eaff;min-height:168px;transition:transform .15s ease,box-shadow .15s ease}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+.tile{display:flex;flex-direction:column;background:#1d0d38;border:1px solid #3a1f6e;border-top:5px solid var(--acc);border-radius:14px;overflow:hidden;text-decoration:none;color:#f3eaff;transition:transform .15s ease,box-shadow .15s ease}
 .tile:hover,.tile:active{transform:translateY(-3px);box-shadow:0 8px 26px rgba(0,0,0,.5),0 0 0 1px var(--acc)}
-.tile .pos{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700}
-.tile .name{font-size:1.25rem;font-weight:800;line-height:1.15}
+.tile .art{display:block;background:#0d0218;line-height:0}
+.tile .art img{display:block;width:100%;height:auto}
+.tile .cap{display:flex;flex-direction:column;gap:.25rem;padding:.7rem .9rem 1rem;flex:1}
+.tile .pos{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.tile .name{font-size:1.2rem;font-weight:800;line-height:1.15}
 .tile .role{font-size:.85rem;opacity:.85}
 .tile .zone{font-size:.78rem;opacity:.65}
-.tile .status{margin-top:auto;font-size:.78rem;font-weight:700;letter-spacing:.04em}
+.tile .status{margin-top:auto;padding-top:.45rem;font-size:.78rem;font-weight:700;letter-spacing:.04em}
 .tile .status.live{color:#7dff9a}
 .tile .status.building{color:#ffc400}
 .tile .status.soon{color:#cdbcf5;opacity:.8}
@@ -32,21 +35,21 @@ h2{font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:#cdbcf5;bo
 
 <h2>The Final Seven &mdash; Root to Crown</h2>
 <div class="grid">
-<a class="tile" style="--acc:#c1122f" href="../olivia/"><span class="pos">Root &middot; Zone 7</span><span class="name">Olivia</span><span class="role">007IVE</span><span class="zone">SoHo &middot; crimson</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#ff7a1a" href="../lolita/"><span class="pos">Sacral &middot; Zone 6</span><span class="name">Lolita</span><span class="role">Ember Fox</span><span class="zone">fire orange</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#ffc400" href="../masa/"><span class="pos">Solar Plexus &middot; Zone 5</span><span class="name">Masa</span><span class="role">MASANJI</span><span class="zone">gold</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#21bec4" href="../lake/"><span class="pos">Heart &middot; Zone 4</span><span class="name">Lake</span><span class="role">Heart of the crew</span><span class="zone">teal</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#4da8ff" href="../ivan/"><span class="pos">Voice &middot; Zone 3</span><span class="name">Ivan</span><span class="role">The Voice</span><span class="zone">icy blue</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#a678e8" href="../michael/"><span class="pos">Third Eye &middot; Zone 2</span><span class="name">Michael</span><span class="role">Third Eye</span><span class="zone">dark purple</span><span class="status building">Board building &mdash; outfit sweep in progress &rarr; walkthrough</span></a>
-<a class="tile hero" style="--acc:#ff6b81" href="sean/"><span class="pos">Crown &middot; Zone 1</span><span class="name">Sean &mdash; CAPTAIN CURLZZZ</span><span class="role">The Captain</span><span class="zone">pinkish-red</span><span class="status live">&#9654; BOARD LIVE &mdash; tap to play</span></a>
+<a class="tile" style="--acc:#c1122f" href="../olivia/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1HNirIs1VgIppilD9D5vdfQfdyhDvR07p&sz=w800" alt="Olivia — Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Root &middot; Zone 7</span><span class="name">Olivia</span><span class="role">007IVE</span><span class="zone">SoHo &middot; crimson</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#ff7a1a" href="../lolita/"><span class="art"><img src="https://drive.google.com/thumbnail?id=11zUG9lPEWtZ5XHtBavGxOjhKfckS6bSW&sz=w800" alt="Lolita — spin-off emblem" loading="lazy"></span><span class="cap"><span class="pos">Sacral &middot; Zone 6</span><span class="name">Lolita</span><span class="role">Ember Fox</span><span class="zone">fire orange</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#ffc400" href="../masa/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1-IKq8_ZiEX0DILCn47hFM4WV37Gm3AGP&sz=w800" alt="Masa — Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Solar Plexus &middot; Zone 5</span><span class="name">Masa</span><span class="role">MASANJI</span><span class="zone">gold</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#21bec4" href="../lake/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1IFlyTli6iR3XOXXh_lizlxFXNaFqklTJ&sz=w800" alt="Lake — spin-off emblem" loading="lazy"></span><span class="cap"><span class="pos">Heart &middot; Zone 4</span><span class="name">Lake</span><span class="role">Heart of the crew</span><span class="zone">teal</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#4da8ff" href="../ivan/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1Hv9mfdX9QF38dnsrw_BpUBRMnVQL9LAW&sz=w800" alt="Ivan — Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Voice &middot; Zone 3</span><span class="name">Ivan</span><span class="role">The Voice</span><span class="zone">icy blue</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#a678e8" href="../michael/"><span class="art"><img src="https://drive.google.com/thumbnail?id=12t0d45PgmszAlD4xraubPE4y0DL7ElpA&sz=w800" alt="Michael — Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Third Eye &middot; Zone 2</span><span class="name">Michael</span><span class="role">Third Eye</span><span class="zone">dark purple</span><span class="status building">Board building &mdash; outfit sweep in progress &rarr; walkthrough</span></span></a>
+<a class="tile hero" style="--acc:#ff6b81" href="sean/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1Xu6j5aWagttEIjIKFar3BmMOFfC94I3y&sz=w800" alt="Sean — CAPTAIN CURLZZZ official final Wanted poster" loading="lazy"></span><span class="cap"><span class="pos">Crown &middot; Zone 1</span><span class="name">Sean &mdash; CAPTAIN CURLZZZ</span><span class="role">The Captain</span><span class="zone">pinkish-red</span><span class="status live">&#9654; BOARD LIVE &mdash; tap to play</span></span></a>
 </div>
 
 <h2>Extended Cast</h2>
 <div class="grid">
-<a class="tile" style="--acc:#c0c8d4" href="../mikey/"><span class="pos">The Eighth</span><span class="name">Mikey</span><span class="role">Silver Wolf</span><span class="zone">silver &middot; lone wolf</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#6b8f71" href="../derek/"><span class="pos">Vine Co</span><span class="name">Derek</span><span class="role">Detective Vape Grind</span><span class="zone">the detective</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#b04a8a" href="../katerina/"><span class="pos">Alley Wayz</span><span class="name">Katerina</span><span class="role">The double agent</span><span class="zone">anti-villain</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
-<a class="tile" style="--acc:#d98a4b" href="../vanessa/"><span class="pos">Crew</span><span class="name">Vanessa</span><span class="role">Nesquik</span><span class="zone">costume &amp; set design</span><span class="status soon">Board coming &rarr; walkthrough</span></a>
+<a class="tile" style="--acc:#c0c8d4" href="../mikey/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1dkxYDhiq2LkIRMB-rc3GS2JFycwSqGmz&sz=w800" alt="Mikey — Silver Wolf spin-off emblem" loading="lazy"></span><span class="cap"><span class="pos">The Eighth</span><span class="name">Mikey</span><span class="role">Silver Wolf</span><span class="zone">silver &middot; lone wolf</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#6b8f71" href="../derek/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1Ra8XA2LCwG2b2Qmsv2KtUsaieC0mrXlc&sz=w800" alt="Derek — Detective Vape Grind Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Vine Co</span><span class="name">Derek</span><span class="role">Detective Vape Grind</span><span class="zone">the detective</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#b04a8a" href="../katerina/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1UIjSDKa76n1pc4x5BahXuP1IlRaU1dHZ&sz=w800" alt="Katerina — Wanted poster art" loading="lazy"></span><span class="cap"><span class="pos">Alley Wayz</span><span class="name">Katerina</span><span class="role">The double agent</span><span class="zone">anti-villain</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
+<a class="tile" style="--acc:#d98a4b" href="../vanessa/"><span class="art"><img src="https://drive.google.com/thumbnail?id=1EWcfh4K4_kpAqhNDnbDH7MvMdBhhZrf3&sz=w800" alt="Vanessa — Nesquik spin-off emblem" loading="lazy"></span><span class="cap"><span class="pos">Crew</span><span class="name">Vanessa</span><span class="role">Nesquik</span><span class="zone">costume &amp; set design</span><span class="status soon">Board coming &rarr; walkthrough</span></span></a>
 </div>
 
 <p class="note">Boards roll out one pirate at a time &mdash; sweep their existing fits first, keep everything, then build. Sean&rsquo;s board is the template.</p>
