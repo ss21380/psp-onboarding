@@ -48,6 +48,15 @@
   .btn { display:inline-block; background:var(--ember); color:#fff; font-family:Verdana,sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; text-decoration:none; padding:13px 22px; border-radius:26px; margin-top:8px; }
   footer { text-align:center; padding:38px 16px 46px; color:#8d7c62; font-size:13px; font-family:Verdana,sans-serif; letter-spacing:1px; }
 </style>
+<link rel="stylesheet" href="assets/business-experience.css">
+<style>:root{--bx-accent:#f6b64f;}
+.bx-cafe-intro{padding:clamp(1rem,3vw,1.7rem);background:linear-gradient(145deg,#3b1b2c,#251910);border:1px solid #ce8c4170;border-radius:18px;margin-top:1.25rem}
+.bx-cafe-intro h2{border:0;padding:0;margin:.3rem 0;font-size:clamp(1.65rem,4vw,2.3rem)}
+.bx-cafe-intro .bx-paths{margin-bottom:.5rem}
+.bx-zoom img{height:auto!important;max-height:460px;object-fit:contain!important}
+.hero .bx-zoom{cursor:zoom-in}.hero .bx-zoom img{max-height:560px;object-fit:cover!important}
+@media(max-width:560px){nav a{padding:.55rem .65rem;letter-spacing:.06em;font-size:.74rem}section{padding:26px 14px 8px}.hero .title{padding:32px 12px 18px}.hero h1{font-size:clamp(29px,10vw,46px);letter-spacing:1px}.grid,.modes,.split{grid-template-columns:1fr}.market{padding:18px}.hero .kicker{letter-spacing:.08em}}
+</style>
 </head>
 <body>
 <nav>
@@ -58,7 +67,7 @@
 </nav>
 
 <div class="hero">
-  <img src="assets/img-01.jpg" alt="Anime beignets at the waterfront">
+  <img data-bx-gallery src="assets/img-01.jpg" alt="Anime beignets at the waterfront">
   <div class="title">
     <div class="kicker">A Pineapple Street Pirates Ally · Moe “Mr Sophisticated” Presents</div>
     <h1>ANIME BAE CAFE</h1>
@@ -66,20 +75,25 @@
   </div>
 </div>
 
-<section>
+<div class="bx-frame"><div class="bx-cafe-intro" id="welcome">
+ <p class="bx-kicker">Moe · Independent Kingpin ally</p><h2>Your first café adventure starts on the street.</h2><p>Start with the mobile café and an event pilot; explore the planned flagship when you want the bigger vision. Moe has his own operation, not a crew chakra seat. The cart, menu and storefront art are design concepts, not permits, construction, or booked events.</p>
+ <div class="bx-paths"><article><h3>01 · Start mobile</h3><p>Cart and pop-up ideas first. Choose a feasible operator, unit, menu and host before announcing anything.</p><a class="bx-btn primary" href="#popups">Explore the pilot</a></article><article><h3>02 · The visual menu</h3><p>Browse the existing beignet designs. Tap artwork to expand in place.</p><a class="bx-btn" href="#menu">Browse the menu</a></article><article><h3>03 · The bigger dream</h3><p>Storefront, daytime, lounge and late-night concepts, together in one vault.</p><a class="bx-btn" href="#designs">Design Vault</a></article></div>
+ <p class="bx-kicker">Chapter index</p><div id="journey-index" class="bx-index" data-bx-index role="navigation" aria-label="Moe chapter index"></div>
+ </div></div>
+<section id="cafe" data-bx-section="Room vision">
   <div class="kicker">✦ Step Inside</div>
-  <h2>The Café, For Real</h2>
+  <h2>The Café, For Real · Design Vision</h2>
   <p>Daytime under the trees, night under the neon — this is the room Anime Bae Cafe is being built to become.</p>
-  <figure class="card" style="margin-bottom:14px;"><img src="assets/designs/front-bamboo-daytime.png" alt="Daytime — trees through the café, the ANIME BAE sign over the counter."><figcaption><strong>Daytime</strong><span> — trees through the café, the ANIME BAE sign over the counter.</span></figcaption></figure>
+  <figure class="card" style="margin-bottom:14px;"><img data-bx-gallery src="assets/designs/front-bamboo-daytime.png" alt="Daytime — trees through the café, the ANIME BAE sign over the counter."><figcaption><strong>Daytime</strong><span> — trees through the café, the ANIME BAE sign over the counter.</span></figcaption></figure>
   <div class="grid">
-    <figure class="card"><img src="assets/designs/front-tree-interior.png" alt="The tree interior — figures on the shelves, cat-ear neon on the wall."><figcaption><strong>The tree interior</strong><span> — figures on the shelves, cat-ear neon on the wall.</span></figcaption></figure>
-    <figure class="card"><img src="assets/designs/front-cafe-night.png" alt="Night mode — the big ANIME BAE CAFE sign lit."><figcaption><strong>Night mode</strong><span> — the big ANIME BAE CAFE sign lit.</span></figcaption></figure>
+    <figure class="card"><img data-bx-gallery src="assets/designs/front-tree-interior.png" alt="The tree interior — figures on the shelves, cat-ear neon on the wall."><figcaption><strong>The tree interior</strong><span> — figures on the shelves, cat-ear neon on the wall.</span></figcaption></figure>
+    <figure class="card"><img data-bx-gallery src="assets/designs/front-cafe-night.png" alt="Night mode — the big ANIME BAE CAFE sign lit."><figcaption><strong>Night mode</strong><span> — the big ANIME BAE CAFE sign lit.</span></figcaption></figure>
   </div>
 </section>
 
-<section>
+<section id="concept" data-bx-section="Concept">
   <h2>The Concept</h2>
-  <p>The Concept — Anime Bae Cafe starts where Moe already works: a cart and pop-ups that pull up to the crowd — markets, conventions, partner events, private bookings. No lease, no storefront. The café in the Step Inside photos is the room this is building toward: café by day, lounge in the evening, mini-club at night, once the cart numbers are real.</p>
+  <p>The Concept — Anime Bae Cafe starts where Moe already works: a cart and pop-ups that pull up to the crowd — markets, conventions, partner events, private bookings. No lease, no storefront. The café in the Step Inside concept art is the room this is building toward: café by day, lounge in the evening, mini-club at night, once the cart numbers are real.</p>
   <p>One room, three shifts a day. The venue runs three modes, capturing revenue across every demand cycle instead of just dinner:</p>
   <div class="modes">
     <div class="mode"><div class="hrs">Day Mode · 8 AM – 5 PM</div><h3>The Café</h3><p>Soft anime visuals, pastel colors, lo-fi on the speakers. Matcha, espresso, boba, themed pastries, bento boxes, high-speed Wi-Fi, co-working seating and Creator Pods for content and private work.</p></div>
@@ -92,43 +106,43 @@
   </div>
 </section>
 
-<section>
+<section id="menu" data-bx-section="Beignet board">
   <h2>The Beignet Board</h2>
   <p>The signature menu: anime beignets — character energy you can eat. Every plate is a theme, every theme is a photo, every photo is marketing that makes itself. Plus themed drinks, and the Originals for the purists.</p>
   <div class="grid">
-<figure class="card"><img src="assets/img-02.jpg" alt="Golden Gengar beignet concept art"><figcaption><strong>Golden Gengar</strong><span>The signature. A golden Gengar beignet straight out of the shadows.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-03.jpg" alt="Chopper Topper beignet concept art"><figcaption><strong>Chopper Topper</strong><span>The doctor is in — and he's dessert now.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-04.jpg" alt="Sharingan beignet concept art"><figcaption><strong>Sharingan</strong><span>Eat it and see everything. Every layer, every crumb.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-05.jpg" alt="Cherry Blossom beignet concept art"><figcaption><strong>Cherry Blossom</strong><span>Sakura season, powdered and plated.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-06.jpg" alt="Sailor Moon beignet concept art"><figcaption><strong>Sailor Moon</strong><span>In the name of the moon — brunch is served.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-07.jpg" alt="Hello Kitty beignet concept art"><figcaption><strong>Hello Kitty</strong><span>The icon herself, café-style.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-08.jpg" alt="Toad Sage beignet concept art"><figcaption><strong>Toad Sage</strong><span>Legendary status. Legendary sugar.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-09.jpg" alt="Thousand Sunny Boat beignet concept art"><figcaption><strong>Thousand Sunny Boat</strong><span>A savory beignet boat built for a crew that eats like pirates.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-10.jpg" alt="The Duo beignet concept art"><figcaption><strong>The Duo</strong><span>Two-up. Built to share — or not.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-11.jpg" alt="Sweet Trio beignet concept art"><figcaption><strong>Sweet Trio</strong><span>Three flavors deep. The full opening hand.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-12.jpg" alt="Beignets & Drinks beignet concept art"><figcaption><strong>Beignets & Drinks</strong><span>The pairing menu: themed drinks built to match the plate.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-13.jpg" alt="Pineapple Street Pirate beignet concept art"><figcaption><strong>Pineapple Street Pirate</strong><span>The PSP house special. Crew colors, café form.</span></figcaption></figure>
-<figure class="card"><img src="assets/img-14.jpg" alt="The Menu beignet concept art"><figcaption><strong>The Menu</strong><span>The board, updated — beignets, drinks, and the Originals.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-02.jpg" alt="Golden Gengar beignet concept art"><figcaption><strong>Golden Gengar</strong><span>The signature. A golden Gengar beignet straight out of the shadows.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-03.jpg" alt="Chopper Topper beignet concept art"><figcaption><strong>Chopper Topper</strong><span>The doctor is in — and he's dessert now.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-04.jpg" alt="Sharingan beignet concept art"><figcaption><strong>Sharingan</strong><span>Eat it and see everything. Every layer, every crumb.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-05.jpg" alt="Cherry Blossom beignet concept art"><figcaption><strong>Cherry Blossom</strong><span>Sakura season, powdered and plated.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-06.jpg" alt="Sailor Moon beignet concept art"><figcaption><strong>Sailor Moon</strong><span>In the name of the moon — brunch is served.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-07.jpg" alt="Hello Kitty beignet concept art"><figcaption><strong>Hello Kitty</strong><span>The icon herself, café-style.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-08.jpg" alt="Toad Sage beignet concept art"><figcaption><strong>Toad Sage</strong><span>Legendary status. Legendary sugar.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-09.jpg" alt="Thousand Sunny Boat beignet concept art"><figcaption><strong>Thousand Sunny Boat</strong><span>A savory beignet boat built for a crew that eats like pirates.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-10.jpg" alt="The Duo beignet concept art"><figcaption><strong>The Duo</strong><span>Two-up. Built to share — or not.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-11.jpg" alt="Sweet Trio beignet concept art"><figcaption><strong>Sweet Trio</strong><span>Three flavors deep. The full opening hand.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-12.jpg" alt="Beignets & Drinks beignet concept art"><figcaption><strong>Beignets & Drinks</strong><span>The pairing menu: themed drinks built to match the plate.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-13.jpg" alt="Pineapple Street Pirate beignet concept art"><figcaption><strong>Pineapple Street Pirate</strong><span>The PSP house special. Crew colors, café form.</span></figcaption></figure>
+<figure class="card"><img data-bx-gallery src="assets/img-14.jpg" alt="The Menu beignet concept art"><figcaption><strong>The Menu</strong><span>The board, updated — beignets, drinks, and the Originals.</span></figcaption></figure>
   </div>
 </section>
 
-<section>
-  <h2>Pop-Ups, Carts & Private Events</h2>
+<section id="popups" data-bx-section="Mobile pilot">
+  <h2>Pop-Ups, Carts & Private Events</h2><div class="bx-paths"><article><p class="bx-kicker">First practical step</p><h3>One pilot</h3><ul style="padding-left:1.2rem;line-height:1.6"><li>Confirm eligible food operator and permitted unit/location.</li><li>Confirm a limited menu and approved preparation setup.</li><li>Confirm host, date, service roles and paperwork separately.</li></ul><p class="bx-meta">Discussion only; no permit, funding, booking or opening date is claimed.</p></article><article><p class="bx-kicker">Creative front</p><h3>Make the cart inviting</h3><p>Use the existing ship/cart design references as the creative brief, not a construction plan.</p><a class="bx-btn" href="#designs">See the design vault</a></article><article><p class="bx-kicker">Original recipe credit</p><h3>CJ — the OG</h3><p>The Better Beignets origin and recipe lane stay with CJ.</p><a class="bx-btn" href="../cj/">Open CJ’s existing page</a></article></div>
   <div class="split">
     <div>
-      <p>The café doesn't wait for a flagship lease. Anime Bae runs as a pop-up machine right now: daytime pop-ups, evening pop-ups, and a street cart format built for corners like SoHo — plus private events and weddings, where the full character-energy treatment takes over somebody else's big night.</p>
+      <p>The café concept doesn't have to wait for a flagship lease. Anime Bae’s proposed model is a pop-up machine: daytime pop-ups, evening pop-ups, and a street cart format built for corners like SoHo — plus private events and weddings, where the full character-energy treatment takes over somebody else's big night.</p>
       <p>That's the PSP way in: Moe supplies both sides of a versus pop-up. Pirates on one side, the Kingpin's café on the other, and the whole street eats.</p>
-      <img src="assets/img-15.jpg" alt="Anime beignet pop-up art">
+      <img data-bx-gallery src="assets/img-15.jpg" alt="Anime beignet pop-up art">
     </div>
     <div>
-      <img src="assets/img-16.jpg" alt="Anime Bae Cafe daytime pop-up" style="margin-bottom:14px;">
-      <img src="assets/img-17.jpg" alt="Anime Bae Cafe evening pop-up" style="margin-bottom:14px;">
-      <img src="assets/img-18.jpg" alt="Anime Bae Cafe SoHo cart">
+      <img data-bx-gallery src="assets/img-16.jpg" alt="Anime Bae Cafe daytime pop-up" style="margin-bottom:14px;">
+      <img data-bx-gallery src="assets/img-17.jpg" alt="Anime Bae Cafe evening pop-up" style="margin-bottom:14px;">
+      <img data-bx-gallery src="assets/img-18.jpg" alt="Anime Bae Cafe SoHo cart">
     </div>
   </div>
 </section>
 
-<section>
+<section id="market" data-bx-section="Market">
   <div class="market">
     <div class="kicker">The Market · Flushing, Queens</div>
     <h2>The Tradition Just Landed. We Bring the Twist.</h2>
@@ -140,7 +154,7 @@
   </div>
 </section>
 
-<section>
+<section id="business" data-bx-section="Business">
   <h2>The Business — Numbers &amp; Analytics</h2>
   <p>The market underneath Anime Bae Cafe:</p>
   <div class="stats">
@@ -161,10 +175,10 @@
   </p>
 </section>
 
-<section>
+<section id="kingpin" data-bx-section="Meet Moe">
   <h2>Meet Moe — The Kingpin</h2>
   <div class="split">
-    <img src="assets/img-19.jpg" alt="The Kingpin silhouette">
+    <img data-bx-gallery src="assets/img-19.jpg" alt="The Kingpin silhouette">
     <div>
       <p><strong>Moe — “Mr Sophisticated.”</strong> In the PSP world he's the Kingpin: a big boss behind the scenes, low-key running New York under multiple identities, good guy who steps into dangerous businesses to control them from the inside. Rick Ross presence, Shikamaru brain. His cover on the street? Food trucks and a hot dog stand — a double life that happens to serve the best beignets in the five boroughs.</p>
       <p>Moe is an independent ally of the Pineapple Street Pirates — his own boss, not crew. In-story he's the investor and supporter who can supply both sides of a versus pop-up, which is exactly why Anime Bae Cafe lives on this site: when the Pirates pop out, the Kingpin feeds the crowd.</p>
@@ -173,10 +187,10 @@
   </div>
 </section>
 
-<section>
+<section id="real-work" data-bx-section="Real photos">
   <h2>Real Ones, Real Beignets</h2>
   <div class="split">
-    <img src="assets/img-20.jpg" alt="Sean and Olivia with Anime Bae Cafe beignets">
+    <img data-bx-gallery src="assets/img-20.jpg" alt="Sean and Olivia with Anime Bae Cafe beignets">
     <div>
       <p>Not just concept art. Sean and Olivia, on the ground, with the actual beignets — the pop-up is real, the product is real, and the crowd reaction is real.</p>
       <p>Anime Bae Cafe: daytime café, evening lounge, late-night mini-club, city-wide pop-ups, private events and weddings. Built by Moe. Backed by the Pirates. Coming for the category the traditional cafés are busy introducing.</p>
@@ -184,43 +198,44 @@
     </div>
   </div>
   <div class="grid">
-    <figure class="card"><img src="assets/designs/real-olivia-sean-dessert.png" alt="Olivia &amp; Sean — dessert pop-up."><figcaption><strong>Olivia &amp; Sean</strong><span> — dessert pop-up.</span></figcaption></figure>
-    <figure class="card"><img src="assets/designs/real-sean-olivia-rooms.png" alt="Sean &amp; Olivia — French rooms pop-up."><figcaption><strong>Sean &amp; Olivia</strong><span> — French rooms pop-up.</span></figcaption></figure>
+    <figure class="card"><img data-bx-gallery src="assets/designs/real-olivia-sean-dessert.png" alt="Olivia &amp; Sean — dessert pop-up."><figcaption><strong>Olivia &amp; Sean</strong><span> — dessert pop-up.</span></figcaption></figure>
+    <figure class="card"><img data-bx-gallery src="assets/designs/real-sean-olivia-rooms.png" alt="Sean &amp; Olivia — French rooms pop-up."><figcaption><strong>Sean &amp; Olivia</strong><span> — French rooms pop-up.</span></figcaption></figure>
   </div>
 </section>
 
-<section class="section" id="designs">
+<section class="section" id="designs" data-bx-section="Design vault">
 <div class="wrap">
  <div class="kicker">✦ The Design Vault</div>
  <h2>Concepts & Designs</h2>
  <p class="sub">The world of Anime Bae Cafe, drawn up — menu concepts, the cart, the truck, and the Captain himself.</p>
   <div class="menu-grid">
-   <figure class="menu-card span2"><img src="assets/designs/sweet-flavors-menu.jpg" alt="Original Sweet Flavors beignet menu concept"><figcaption><strong>The Original Sweet Flavors</strong> — Strawberry · Nutella · Chocolate. The regular menu concept.</figcaption></figure>
-   <figure class="menu-card"><img src="assets/designs/drunken-fist-bowl.jpg" alt="Drunken Fist signature drink bowl"><figcaption><strong>Drunken Fist</strong> — the signature drink bowl.</figcaption></figure>
-   <figure class="menu-card"><img src="assets/designs/mobile-cart-soho.jpg" alt="Anime Bae Cafe mobile ship cart in SoHo"><figcaption><strong>The Ship Cart</strong> — the mobile pop-up cart, SoHo concept.</figcaption></figure>
-   <figure class="menu-card span2"><img src="assets/designs/truck-gengar-suitely.jpg" alt="Anime Bae Cafe truck at Suitely with Gengar beignet"><figcaption><strong>The Truck at Suitely</strong> — Gengar beignet up front, Captain on the mic.</figcaption></figure>
-   <figure class="menu-card span2"><img src="assets/designs/popout-activation-node.jpg" alt="PopOut activation node with the Anime Bae truck"><figcaption><strong>The Activation Node</strong> — how the truck runs as a client-funded PopOut activation.</figcaption></figure>
-   <figure class="menu-card"><img src="assets/designs/captain-curls-wanted-poster.jpg" alt="CAPTAIN CURLZZZ Wanted poster"><figcaption><strong>WANTED</strong> — CAPTAIN CURLZZZ. One of the charges: Anime Bae Snatching.</figcaption></figure>
-   <figure class="menu-card"><img src="assets/designs/wanted-poster-on-pole.jpg" alt="The Wanted poster up on a pole in the street"><figcaption><strong>In the wild</strong> — the Captain's poster, up on the street.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/neon-storefront.png" alt="The Storefront — ANIME BAE neon, cherry tree out front, line at the door."><figcaption><strong>The Storefront</strong> — ANIME BAE neon, cherry tree out front, line at the door.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/lights-up-manhattan.png" alt="Lights Up Manhattan — the truck at Suitely, wide shot."><figcaption><strong>Lights Up Manhattan</strong> — the truck at Suitely, wide shot.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-interior-59-15.png" alt="Inside the Café — window seats, warm wood."><figcaption><strong>Inside the Café</strong> — window seats, warm wood.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-interior-59-16.png" alt="Inside the Café — the counter run."><figcaption><strong>Inside the Café</strong> — the counter run.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-interior-59-17.png" alt="Inside the Café — booth side."><figcaption><strong>Inside the Café</strong> — booth side.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-dining-room.png" alt="The Dining Room — full-service concept."><figcaption><strong>The Dining Room</strong> — full-service concept.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-store-exterior.png" alt="The Storefront — daytime concept."><figcaption><strong>The Storefront</strong> — daytime concept.</figcaption></figure>
-  <figure class="menu-card"><img src="assets/designs/gallery-counter-concept.png" alt="The Counter — service concept, illustrated."><figcaption><strong>The Counter</strong> — service concept, illustrated.</figcaption></figure>
+   <figure class="menu-card span2"><img data-bx-gallery src="assets/designs/sweet-flavors-menu.jpg" alt="Original Sweet Flavors beignet menu concept"><figcaption><strong>The Original Sweet Flavors</strong> — Strawberry · Nutella · Chocolate. The regular menu concept.</figcaption></figure>
+   <figure class="menu-card"><img data-bx-gallery src="assets/designs/drunken-fist-bowl.jpg" alt="Drunken Fist signature drink bowl"><figcaption><strong>Drunken Fist</strong> — the signature drink bowl.</figcaption></figure>
+   <figure class="menu-card"><img data-bx-gallery src="assets/designs/mobile-cart-soho.jpg" alt="Anime Bae Cafe mobile ship cart in SoHo"><figcaption><strong>The Ship Cart</strong> — the mobile pop-up cart, SoHo concept.</figcaption></figure>
+   <figure class="menu-card span2"><img data-bx-gallery src="assets/designs/truck-gengar-suitely.jpg" alt="Anime Bae Cafe truck at Suitely with Gengar beignet"><figcaption><strong>The Truck at Suitely</strong> — Gengar beignet up front, Captain on the mic.</figcaption></figure>
+   <figure class="menu-card span2"><img data-bx-gallery src="assets/designs/popout-activation-node.jpg" alt="PopOut activation node with the Anime Bae truck"><figcaption><strong>The Activation Node</strong> — how the truck runs as a client-funded PopOut activation.</figcaption></figure>
+   <figure class="menu-card"><img data-bx-gallery src="assets/designs/captain-curls-wanted-poster.jpg" alt="CAPTAIN CURLZZZ Wanted poster"><figcaption><strong>WANTED</strong> — CAPTAIN CURLZZZ. One of the charges: Anime Bae Snatching.</figcaption></figure>
+   <figure class="menu-card"><img data-bx-gallery src="assets/designs/wanted-poster-on-pole.jpg" alt="The Wanted poster up on a pole in the street"><figcaption><strong>In the wild</strong> — the Captain's poster, up on the street.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/neon-storefront.png" alt="The Storefront — ANIME BAE neon, cherry tree out front, line at the door."><figcaption><strong>The Storefront</strong> — ANIME BAE neon, cherry tree out front, line at the door.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/lights-up-manhattan.png" alt="Lights Up Manhattan — the truck at Suitely, wide shot."><figcaption><strong>Lights Up Manhattan</strong> — the truck at Suitely, wide shot.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-interior-59-15.png" alt="Inside the Café — window seats, warm wood."><figcaption><strong>Inside the Café</strong> — window seats, warm wood.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-interior-59-16.png" alt="Inside the Café — the counter run."><figcaption><strong>Inside the Café</strong> — the counter run.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-interior-59-17.png" alt="Inside the Café — booth side."><figcaption><strong>Inside the Café</strong> — booth side.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-dining-room.png" alt="The Dining Room — full-service concept."><figcaption><strong>The Dining Room</strong> — full-service concept.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-store-exterior.png" alt="The Storefront — daytime concept."><figcaption><strong>The Storefront</strong> — daytime concept.</figcaption></figure>
+  <figure class="menu-card"><img data-bx-gallery src="assets/designs/gallery-counter-concept.png" alt="The Counter — service concept, illustrated."><figcaption><strong>The Counter</strong> — service concept, illustrated.</figcaption></figure>
   </div>
 </div>
 </section>
  
    
- <section>
+ <section id="future" data-bx-section="Future">
   <div class="kicker">✦ Future Endeavors</div>
   <h2>Pirate Bay — The Island Chapter</h2>
   <p>Anime Bae Fest at Pirate Bay: Grand Line Runway · Baratie Bites · Navigator's Deck · Creator Cove. A small Coney Island proof of concept first; the flagship dream after. Art in development.</p>
 </section>
 
 <footer>PINEAPPLE STREET PIRATES · ANIME BAE CAFE — A MOE “MR SOPHISTICATED” VENTURE · ALLY PAGE</footer>
+<script defer src="assets/business-experience.js"></script>
 </body>
 </html>

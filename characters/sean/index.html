@@ -30,7 +30,29 @@ header p{margin:0;opacity:.8;font-size:.9rem}
 .pip.active{border-color:#ff6b81;background:#4a1220;box-shadow:0 0 0 1px #ff6b81}
 .rule{margin-top:1.4rem;text-align:center;background:#4a1220;border:1px solid #ff6b81;border-radius:12px;padding:.8rem 1rem;font-weight:700}
 .lib{margin-top:1rem;text-align:center;font-size:.85rem;opacity:.75;line-height:1.5}
-</style></head>
+</style><link rel="stylesheet" href="../../moe/assets/business-experience.css">
+<style>:root{--bx-accent:#ff9daf;}
+body{background:radial-gradient(900px 450px at 50% -100px,#33152c,#12081f 68%)}
+.wrap{max-width:1050px;padding:1rem clamp(.8rem,3vw,2rem) 3rem}
+header{max-width:900px;margin:1rem auto}
+.bx-captain-cover{display:grid;grid-template-columns:1.15fr .85fr;gap:1.3rem;align-items:center;background:linear-gradient(140deg,#481522,#170b29 64%);padding:clamp(1rem,3vw,2rem);border-radius:24px;border:1px solid #ff6b816e;box-shadow:0 18px 45px #05010c60}
+.bx-captain-cover h2{color:#ffd9e2;line-height:1.12;font:800 clamp(2rem,5.5vw,3.5rem)/1.08 system-ui;margin:.3rem 0}
+.bx-captain-cover p{color:#f3eaff;line-height:1.55;max-width:38rem}
+.bx-captain-cover figure{margin:0;display:grid;gap:.5rem;max-width:100%;min-width:0}
+.bx-captain-cover figure img{max-height:440px;object-fit:contain;background:#0b0518}
+.bx-captain-cover figcaption{font-size:.78rem;opacity:.78;text-align:center}
+.bx-scene{margin:2rem 0;border-radius:18px;padding:clamp(1rem,3vw,2rem);border:1px solid #ff6b8155;background:linear-gradient(135deg,#29162d,#1c112a)}
+.bx-scene h2{color:var(--bx-accent);font-size:clamp(1.5rem,4vw,2.15rem);margin:.25rem 0 .65rem}
+.bx-scene p{line-height:1.55;max-width:58rem}
+.bx-scene video{width:100%;max-height:410px;display:block;border-radius:14px;background:#0d0619;object-fit:contain}
+.bx-look-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:1rem;align-items:start}
+.bx-look-grid .panel{margin-top:0}.bx-look-stack{min-width:0}.stage img{height:min(65vh,540px)}
+#shot{cursor:zoom-in}.bx-outfit-open{position:absolute;bottom:.55rem;right:.55rem;padding:.5rem .75rem;background:#180b24ec;color:#fff;border:1px solid #ff6b81;border-radius:10px;font:650 .83rem/1.2 system-ui;cursor:pointer;min-height:44px}
+.bx-identity-list{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));padding:0;list-style:none}.bx-identity-list li{padding:.85rem;background:#10091e;border:1px solid #532354;border-radius:12px}
+.bx-identity-list strong{display:block;color:#ff9daf;margin-bottom:.25rem}
+@media(max-width:680px){.bx-captain-cover,.bx-look-grid{grid-template-columns:1fr}.bx-captain-cover figure{max-width:min(100%,400px);margin:auto}.stage img{height:min(60vh,470px)}.bx-captain-cover h2{font-size:2.15rem}}
+</style>
+</head>
 <body><div class="wrap">
 <a class="back" href="../">&larr; Character Select</a><a class="back" href="../../">Crew Onboarding home</a>
 <header>
@@ -39,24 +61,47 @@ header p{margin:0;opacity:.8;font-size:.9rem}
 <p>Same captain, eight slots. Arrows, swipe, or keys &mdash; the outfit swaps, the man doesn&rsquo;t.</p>
 </header>
 
-<div class="stage" id="stage">
-<img id="shot" src="" alt="">
+<section class="bx-captain-cover" id="welcome" data-bx-section="Welcome">
+ <div><p class="bx-kicker">Captain’s issue · Crown · Columbus Circle</p><h2>New York, you got ten seconds?</h2><p>Reconnecting New Yorkers through creative encounters, street interviews, and real-world talent. Discover the story after the mission: choose what draws you in.</p><div class="bx-actions"><a class="bx-btn primary" href="#mic">Take the mic ↓</a><a class="bx-btn" href="#look">Explore the character</a></div><p class="bx-meta">Kips Bay native · @captaincurlzzz · public character introduction. No private crew requests or unpublished story reveals.</p></div>
+ <figure><img data-bx-gallery src="https://drive.google.com/thumbnail?id=1i7M1_jtpIVc4D4C2N6tj1fX_AZC5JWuU&amp;sz=w1200" alt="CAPTAIN CURLZZZ Wanted poster, triple-Z staircase public reference"><figcaption>Wanted poster · $300,000,000 · tap to enlarge</figcaption><a class="bx-btn" href="https://drive.google.com/file/d/1i7M1_jtpIVc4D4C2N6tj1fX_AZC5JWuU/view">Original public poster reference</a></figure>
+</section>
+<div id="journey-index" aria-label="Captain's journey"><p class="bx-kicker">Choose your path</p><div class="bx-index" data-bx-index role="navigation" aria-label="Chapter index"></div></div>
+<section class="bx-scene" id="mic" data-bx-section="The sidewalk">
+ <p class="bx-kicker">01 / The sidewalk</p><h2>What are you wanted for?</h2><p>Imagine a street interview in New York: the light is about to change and the captain holds out the mic. This playful scene comes from the original Sean walkthrough design.</p><div class="bx-actions" data-bx-choice><button type="button" class="bx-btn" aria-pressed="false" data-message="Your turn: tell the city what you are wanted for. Share your story if you choose.">I’ll take the mic ↗</button><button type="button" class="bx-btn" aria-pressed="false" data-message="Watch and learn first: explore the captain’s creative story, then decide what you want to contribute.">Hold up. You go first ↗</button></div><p class="bx-meta" aria-live="polite" data-bx-output>Choose a path. This is a local interaction; no answer is recorded or sent.</p>
+ <div class="bx-paths"><article><h3>Real-world side</h3><p>Street content, activations, creative collaborations.</p><a class="bx-btn" href="#pass-it-on">Find a contribution path</a></article><article><h3>Story side</h3><p>Explore the captain’s fictional identity, approved looks and forms already in the character board.</p><a class="bx-btn" href="#look">Explore the character</a></article></div>
+</section>
+<section class="bx-scene" id="look" data-bx-section="Character">
+ <p class="bx-kicker">02 / Character select</p><h2>Same captain. Change the look.</h2><p>Choose the public outfit and character board below. Outfit and fictional form are distinct; original names, descriptions and source artwork remain intact.</p>
+ <div class="bx-look-grid"><div class="bx-look-stack">
+ <div class="stage" id="stage">
+<img id="shot" src="" alt="" tabindex="0" role="button" aria-label="Enlarge current outfit">
+<button class="bx-outfit-open" type="button" id="fit-expand">Enlarge ＋</button>
 <button class="arrow prev" id="prev" aria-label="Previous outfit">&#8249;</button>
 <button class="arrow next" id="next" aria-label="Next outfit">&#8250;</button>
 <span class="counter" id="counter"></span>
 </div>
 
-<div class="pips" id="pips"></div>
+<div class="pips" id="pips" aria-label="Outfit index"></div></div>
 
 <div class="panel">
 <span class="tag" id="tag"></span>
 <h2 id="slotName"></h2>
 <ul id="breakdown"></ul>
 <div class="verdict" id="verdict"></div>
-</div>
+</div></div>
 
 <div class="rule">Sean&rsquo;s standing rule: Sean doesn&rsquo;t do black pants &mdash; blue, gray sweats, or shorts.</div>
-<p class="lib">More of Sean&rsquo;s approved fits live in his outfit library (S-01, S-09, S-10, S-11, S-12, S-16) &mdash; kept, not lost. They join the board as extra slots when Sean says so.</p>
+<p class="lib">More of Sean&rsquo;s approved fits live in his outfit library (S-01, S-09, S-10, S-11, S-12, S-16) &mdash; kept, not lost. They join the board as extra slots when Sean says so.</p></section>
+<section class="bx-scene" id="identity" data-bx-section="Identity">
+ <p class="bx-kicker">03 / Captain’s field card</p><h2>The person, the place, the mission.</h2>
+ <ul class="bx-identity-list"><li><strong>Real name / public persona</strong>Sean Joseph · CAPTAIN CURLZZZ</li><li><strong>Role</strong>Captain · Crown</li><li><strong>Home anchor</strong>Columbus Circle · Kips Bay roots</li><li><strong>Color</strong>Pinkish-red</li><li><strong>Creative lanes</strong>Content, acting, street interviews and activations</li><li><strong>Mission</strong>Reconnect the city through talent and real encounters</li><li><strong>Style</strong>Established eight-look board, with the locked main shirt and blue denim</li><li><strong>Wanted</strong>Public fictional poster; bounty $300 million</li></ul>
+ <p class="bx-meta">Unreleased story beats, private biography and collaboration decisions are not included on this public route.</p>
+</section>
+<section class="bx-scene" id="pass-it-on" data-bx-section="Pass it on">
+ <p class="bx-kicker">04 / Pass it on</p><h2>Who gets the mic next?</h2><p>Choose the crew, a creative ally or the existing character atlas. Actual filming, contribution and scheduling are agreed with Sean and participants separately.</p>
+ <div class="bx-paths"><article><h3>Meet the crew</h3><p>Return to the existing collection of personalized walkthroughs.</p><a class="bx-btn" href="../../">Crew onboarding</a></article><article><h3>Create together</h3><p>See the public Anime Bae Café creative project and its pilot concept.</p><a class="bx-btn" href="../../moe/">Anime Bae Café</a></article><article><h3>Choose a character</h3><p>Explore the existing boards, without a separate mirror of the crew site.</p><a class="bx-btn" href="../">Character select</a></article></div>
+ <p class="bx-kicker">Existing PSP visual sting</p><video controls playsinline muted preload="metadata" src="../../assets/wave-nyc-logo-sting.mp4" aria-label="Existing Pineapple Street Pirates visual sting"></video><p class="bx-meta">Public existing loop · same source as the current member welcome pages. No new audio or motion was added.</p>
+</section>
 
 <script>
 var SLOTS=[
@@ -112,14 +157,28 @@ nm.textContent='0'+(i+1)+' — '+s.name;
 bd.innerHTML=s.items.map(function(t){return '<li>'+t+'</li>'}).join('');
 vd.innerHTML='<b>Sean’s verdict:</b> '+s.verdict;
 ct.textContent=(i+1)+' / '+SLOTS.length;
-var ps=pips.children;for(var j=0;j<ps.length;j++){ps[j].className='pip'+(j===i?' active':'')}}
+var ps=pips.children;for(var j=0;j<ps.length;j++){ps[j].className='pip'+(j===i?' active':'');ps[j].setAttribute('aria-pressed',String(j===i))}}
 document.getElementById('prev').addEventListener('click',function(){show(i-1)});
 document.getElementById('next').addEventListener('click',function(){show(i+1)});
-document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(i-1)}if(e.key==='ArrowRight'){show(i+1)}});
+document.addEventListener('keydown',function(e){if(document.querySelector('dialog[open]'))return;if(!st.contains(document.activeElement)&&!pips.contains(document.activeElement))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1))}});
 var x0=null,st=document.getElementById('stage');
 st.addEventListener('touchstart',function(e){x0=e.changedTouches[0].clientX},{passive:true});
 st.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1))}x0=null},{passive:true});
 SLOTS.forEach(function(s){var im=new Image();im.src=s.img});
 show(0);
+// Separate outfit viewer keeps the current slot in sync and returns focus without losing the user's chapter.
+var fitDialog=document.createElement('dialog');fitDialog.className='bx-gallery-dialog';fitDialog.setAttribute('aria-label','Expanded captain outfit');
+fitDialog.innerHTML='<div class="bx-viewer-top"><span class="bx-viewer-title" id="fitTitle"></span><button class="bx-btn bx-close" type="button" aria-label="Close outfit">Close ×</button></div><img alt=""><div class="bx-viewer-bottom"><button class="bx-btn" id="fitPrev" type="button">← Previous</button><span class="bx-count" id="fitCount"></span><button class="bx-btn" id="fitNext" type="button">Next →</button></div>';
+document.body.appendChild(fitDialog);var fitFocus=null,fitImg=fitDialog.querySelector('img');
+function syncFit(){var s=SLOTS[i];fitImg.src=s.img;fitImg.alt=s.alt;fitDialog.querySelector('#fitTitle').textContent=s.name;fitDialog.querySelector('#fitCount').textContent=(i+1)+' / '+SLOTS.length}
+function openFit(trigger){fitFocus=trigger;syncFit();if(typeof fitDialog.showModal==='function')fitDialog.showModal();else fitDialog.setAttribute('open','');document.body.classList.add('bx-dialog-open');fitDialog.querySelector('.bx-close').focus()}
+function closeFit(){if(typeof fitDialog.close==='function')fitDialog.close();else{fitDialog.removeAttribute('open');restoreFit()}}
+function moveFit(d){show(i+d);syncFit()}
+document.getElementById('fit-expand').addEventListener('click',function(){openFit(this)});
+shot.addEventListener('click',function(){openFit(this)});shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openFit(this)}});
+fitDialog.querySelector('.bx-close').addEventListener('click',closeFit);fitDialog.querySelector('#fitPrev').addEventListener('click',()=>moveFit(-1));fitDialog.querySelector('#fitNext').addEventListener('click',()=>moveFit(1));
+fitDialog.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();moveFit(e.key==='ArrowRight'?1:-1)}else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();closeFit()}});
+function restoreFit(){document.body.classList.remove('bx-dialog-open');fitImg.removeAttribute('src');fitFocus?.focus({preventScroll:true})}fitDialog.addEventListener('close',restoreFit);fitDialog.addEventListener('cancel',function(e){e.preventDefault();closeFit()});
 </script>
-</div></body></html>
+</div><script defer src="../../moe/assets/business-experience.js"></script>
+</body></html>
