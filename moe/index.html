@@ -35,6 +35,12 @@
   .card figcaption { padding:12px 14px; }
   .card strong { display:block; color:#fff; font-size:17px; margin-bottom:4px; }
   .card span { font-size:14px; color:#d9c9ab; line-height:1.45; }
+  .menu-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr)); gap:14px; align-items:start; }
+  .menu-card { background:#241a10; border:1px solid #4a3517; border-radius:6px; overflow:hidden; }
+  .menu-card img { width:100%; height:auto; display:block; }
+  .menu-card figcaption { padding:12px 14px; font-size:14px; color:#d9c9ab; line-height:1.45; }
+  .menu-card strong { color:#fff; font-size:17px; }
+  @media (min-width:600px) { .menu-card.span2 { grid-column:span 2; } }
   .split { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; align-items:start; }
   .split img { width:100%; border-radius:6px; border:1px solid #4a3517; }
   .market { background:linear-gradient(160deg, #2b0a1e, #17110d 65%); border:1px solid var(--pink); border-radius:8px; padding:28px; margin-top:10px; }
@@ -194,7 +200,7 @@
    <figure class="menu-card"><img src="assets/designs/mobile-cart-soho.jpg" alt="Anime Bae Cafe mobile ship cart in SoHo"><figcaption><strong>The Ship Cart</strong> — the mobile pop-up cart, SoHo concept.</figcaption></figure>
    <figure class="menu-card span2"><img src="assets/designs/truck-gengar-suitely.jpg" alt="Anime Bae Cafe truck at Suitely with Gengar beignet"><figcaption><strong>The Truck at Suitely</strong> — Gengar beignet up front, Captain on the mic.</figcaption></figure>
    <figure class="menu-card span2"><img src="assets/designs/popout-activation-node.jpg" alt="PopOut activation node with the Anime Bae truck"><figcaption><strong>The Activation Node</strong> — how the truck runs as a client-funded PopOut activation.</figcaption></figure>
-   <figure class="menu-card"><img src="assets/designs/captain-curls-wanted-poster.jpg" alt="Captain Curlzz Wanted poster"><figcaption><strong>WANTED</strong> — Captain Curlzz. One of the charges: Anime Bae Snatching.</figcaption></figure>
+   <figure class="menu-card"><img src="assets/designs/captain-curls-wanted-poster.jpg" alt="CAPTAIN CURLZZZ Wanted poster"><figcaption><strong>WANTED</strong> — CAPTAIN CURLZZZ. One of the charges: Anime Bae Snatching.</figcaption></figure>
    <figure class="menu-card"><img src="assets/designs/wanted-poster-on-pole.jpg" alt="The Wanted poster up on a pole in the street"><figcaption><strong>In the wild</strong> — the Captain's poster, up on the street.</figcaption></figure>
   <figure class="menu-card"><img src="assets/designs/neon-storefront.png" alt="The Storefront — ANIME BAE neon, cherry tree out front, line at the door."><figcaption><strong>The Storefront</strong> — ANIME BAE neon, cherry tree out front, line at the door.</figcaption></figure>
   <figure class="menu-card"><img src="assets/designs/lights-up-manhattan.png" alt="Lights Up Manhattan — the truck at Suitely, wide shot."><figcaption><strong>Lights Up Manhattan</strong> — the truck at Suitely, wide shot.</figcaption></figure>
