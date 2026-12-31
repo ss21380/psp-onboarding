@@ -84,15 +84,23 @@
     if ((audio && item.type!=='audio') || (!audio && !['youtube','video'].includes(item.type))) return;
     event.preventDefault();event.stopImmediatePropagation();
     const panel=document.createElement('div');panel.className='psp-media-panel';
+    // Mapped gallery panels live inside figure.gvid. Keep nested controls from
+    // bubbling into its legacy click/keydown listeners, including after close.
+    panel.addEventListener('click',event=>event.stopPropagation());
+    panel.addEventListener('keydown',event=>event.stopPropagation());
     const bar=document.createElement('div');bar.className='psp-media-bar';
     const status=document.createElement('span');status.className='psp-media-status';status.setAttribute('role','status');
-    const btn=document.createElement('button');btn.type='button';btn.textContent='Close player';btn.addEventListener('click',()=>close(true));
+    const btn=document.createElement('button');btn.type='button';btn.textContent='Close player';btn.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();close(true);});
     const label=trigger.querySelector('.gcap')?.textContent||trigger.textContent.trim();
     const hidden=trigger.matches('figure')?(trigger.querySelector('.gimg')||trigger):trigger;
     if (item.type==='youtube') {
       const frame=document.createElement('div');frame.className='psp-media-frame';
       const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(item.id)+'?rel=0&playsinline=1&autoplay=1';
       iframe.title=label;iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;
+      // iframe load alone does not indicate media playback. Keep an honest,
+      // persistent recovery hint instead of asserting that a stream is ready.
+      status.textContent='If playback stalls, close and retry or use the original in Your Files.';
+      iframe.addEventListener('error',()=>status.textContent='Player failed to load. Close and retry or use the original in Your Files.');
       frame.append(iframe);panel.append(frame);
     } else {
       const media=document.createElement(audio?'audio':'video');media.controls=true;media.preload='metadata';media.src=item.url;media.setAttribute('aria-label',label);
