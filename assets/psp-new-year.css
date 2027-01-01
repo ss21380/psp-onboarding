@@ -39,3 +39,56 @@
 @media(max-width:700px){.ny-stage{grid-template-columns:1fr;gap:25px;padding:28px 20px 35px}.ny-profile h1{font-size:clamp(49px,11vw,78px)}.ny-captain{max-width:350px;width:100%;margin:auto}.captain-poster{max-width:180px}.captain-poster img{max-height:240px}.ny-ring{max-width:240px}.ny-grid,.ny-extended{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ny-art{aspect-ratio:1/1}.ny-ally-grid{grid-template-columns:1fr}.ny-section-title{align-items:flex-start}.ny-mast{padding:14px 18px;align-items:flex-start}.ny-mast nav{font-size:12px;justify-content:flex-end}.ny-profile .ny-lead{font-size:15px}.psp-personal .psp-hero{grid-template-columns:1fr;min-height:0;padding:25px 17px;gap:20px}.psp-personal .psp-hero .land-head .kicker{flex-wrap:wrap}.psp-personal .psp-hero-art img{max-height:230px}.psp-personal .psp-hero-art:before{max-width:230px}.psp-personal .psp-routes{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.psp-personal .psp-routes .psp-door{min-height:146px;padding:13px 10px}.psp-personal .psp-deck-head h2{font-size:21px}.psp-personal .landing .land-imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.psp-personal .psp-hero h1{font-size:clamp(33px,8vw,50px)}}
 @media(max-width:360px){.ny-mast{flex-wrap:wrap}.ny-mast nav{justify-content:flex-start}.ny-section-title{flex-wrap:wrap}.psp-personal .psp-deck-head{align-items:flex-start}.psp-personal .psp-hero-actions a{width:100%}.psp-personal .psp-routes{grid-template-columns:1fr}.psp-personal .psp-routes .psp-door{min-height:0}}
 @media(prefers-reduced-motion:reduce){.ny-card,.psp-personal .psp-door{transition:none}.ny-card:hover,.psp-personal .psp-door:hover{transform:none}}
+
+/* Keep the three stepped Zs together. The roster title can break at the space. */
+.ny-home .ny-cap h3 .stair {
+  display: block;
+  max-width: 100%;
+  font-size: min(1em, 16px);
+  line-height: 1.25;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+
+/* Let nested chapters and thumbnail grids shrink to the available space. */
+.psp-personal .ch-files,
+.psp-personal .vlist,
+.psp-personal .pgroup .plist,
+.psp-personal .glist { grid-template-columns: minmax(0, 1fr); }
+.psp-personal .gcard,
+.psp-personal .ch-files li,
+.psp-personal .ch-head > div,
+.psp-personal .glist li { min-width: 0; overflow-wrap: anywhere; }
+.psp-personal .ch-files .gthumb img { max-width: 100%; height: auto; aspect-ratio: 3 / 2; }
+@media (max-width: 600px) {
+  .psp-personal .ch-files :is(.wvid, .wdoc:not(.gthumb)),
+  .psp-personal .glist a {
+    display: block;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .psp-personal :is(.ch-files, .glist) .k { display: block; margin-bottom: 4px; }
+  .psp-personal .ch-files .badge { vertical-align: 1px; }
+  .psp-personal .gcols { grid-template-columns: minmax(0, 1fr); }
+  .psp-personal .gg { grid-template-columns: minmax(0, 1fr); }
+  .psp-personal :is(.gcard, .chapter, .front-door) { padding-inline: 14px; }
+  .psp-personal .savebar p { min-width: 0; flex-basis: 100%; }
+  .psp-personal .land-imgs figure { min-width: 0; }
+  .psp-personal .land-imgs figcaption { overflow-wrap: anywhere; }
+}
+
+/* Lake has four street photos with no local grid rules. */
+.psp-lake .street-imgs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+  gap: 10px;
+}
+.psp-lake .street-imgs img {
+  display: block;
+  width: 100%;
+  height: 104px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ink);
+}
