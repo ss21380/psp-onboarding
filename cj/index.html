@@ -35,6 +35,15 @@
   footer{margin-top:70px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:24px}
   a{color:var(--pink)}
 </style>
+<link rel="stylesheet" href="../moe/assets/business-experience.css">
+<style>:root{--bx-accent:#ffc95e;}
+header{padding:clamp(30px,7vw,72px) 10px 30px}h1{font-size:clamp(2.2rem,9vw,56px)}h2{font-size:clamp(1.45rem,6vw,30px)}
+.bx-visual-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:.75rem;margin:1rem 0}
+.bx-visual-grid figure{margin:0;background:#171310;border:1px solid #443322;border-radius:12px;overflow:hidden}
+.bx-visual-grid img{height:230px;object-fit:contain;background:#0d0b09}
+.bx-visual-grid figcaption{padding:.65rem;font:500 .83rem/1.4 system-ui;color:#f5ead9}
+@media(max-width:560px){.wrap{padding:0 14px 45px}section{margin-top:32px}.card{padding:16px}.nums{grid-template-columns:1fr 1fr;gap:.55rem}.num{padding:.6rem}.num .big{font-size:clamp(1.1rem,5vw,1.7rem)}p,li{font-size:16px}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -44,8 +53,11 @@
   <h1>CJ — <span class="og">The OG</span></h1>
   <p class="tagline">He built the beignet. Now we're building the world around it.</p>
 </header>
+<div class="bx-actions"><a class="bx-btn" href="../">← Crew hub</a><a class="bx-btn" href="../moe/">Anime Bae Café</a><a class="bx-btn primary" href="#the-ask">CJ’s next step</a></div>
+<div class="bx-paths"><article><p class="bx-kicker">Your lane · recipe and origin</p><h3>Better Beignets, first.</h3><p>Original recipe credit and the making guide are CJ’s; brand and operating roles are distinct.</p></article><article><p class="bx-kicker">First discussion</p><h3>Guide the pilot</h3><p>Agree the recipe and process privately with Sean. The cart operator and launch paperwork are separate.</p></article></div>
+<div id="journey-index"><p class="bx-kicker">CJ’s chapter index</p><div class="bx-index" data-bx-index role="navigation" aria-label="CJ chapter index"></div></div>
 
-<section>
+<section id="origin" data-bx-section="Origin">
   <h2>The Origin</h2>
   <p>Before there was a business plan, there was a deep fryer and a pull-up. In Mississippi, CJ and Sean created the recipe together and ran it the bootleg way — no cart, no permits, no storefront. Just pull up with a fryer and feed people. And it was <strong>fire</strong> — that's not nostalgia, that's the product test this whole thing stands on.</p>
   <p>CJ wrote the foundation down in 2017: the full Better Beignets business plan, the recipes, and the financials (the DONEZO workbook). That work is his. Everything being built now stands on it, and his name stays on it. CJ's based in Dallas now — the revival runs in New York, with CJ guiding the making from there.</p>
@@ -55,7 +67,7 @@
   </div>
 </section>
 
-<section>
+<section id="rebrand" data-bx-section="Rebrand">
   <h2>The Rebrand — Anime Bae Cafe</h2>
   <p>Sean is rebranding Better Beignets as <strong>Anime Bae Cafe</strong>: the same beignets, wrapped in anime character energy — themed flavors, pop-ups and carts first in New York, private events and weddings as the growth play. The food is the marketing: every plate is a theme, every theme is a photo.</p>
   <p>The lanes are split clean:</p>
@@ -64,9 +76,13 @@
     <li><strong>Moe — the operation (being pitched).</strong> Sean has pitched Moe on the cart side: carts, permits, food-vendor logistics, the street operation. He's engaged and replied — nothing is signed yet, and this page won't pretend otherwise.</li>
     <li><strong>Sean — the world.</strong> The brand, the marketing, the PSP machine behind it.</li>
   </ul>
-</section>
+<div><p class="bx-kicker">Existing Anime Bae visual references</p><p class="bx-meta">These are later café/menu concepts from the existing public Moe page; they are not verified photos of CJ’s original 2017 recipe.</p><div class="bx-visual-grid" data-bx-gallery>
+<figure><img src="../moe/assets/designs/sweet-flavors-menu.jpg" alt="The Original Sweet Flavors concept menu"><figcaption>Visual reference · Sweet Flavors menu</figcaption></figure>
+<figure><img src="../moe/assets/img-02.jpg" alt="Golden Gengar beignet concept art"><figcaption>Visual reference · themed beignets</figcaption></figure>
+<figure><img src="../moe/assets/designs/mobile-cart-soho.jpg" alt="Mobile ship cart design"><figcaption>Visual reference · mobile pilot concept</figcaption></figure>
+</div></div></section>
 
-<section>
+<section id="numbers" data-bx-section="Numbers">
   <h2>The Numbers — Re-Based to Today</h2>
   <p>CJ's 2017 costings, rebuilt line by line at December 2026 prices so the revival runs on real math:</p>
   <div class="nums">
@@ -79,8 +95,8 @@
   <p>Sales side — <strong>starter scenarios to confirm, not results or guarantees</strong> — per pop-up day: <strong>$900</strong> small · <strong>$1,800</strong> standard · <strong>$4,500</strong> big day. Four standard pop-ups ≈ $7,200/month on that same scenario math. Volumes, price points, and sell-through still need to be confirmed against a real first pop-up. The full updated plan and the DONEZO workbook carry every line and source.</p>
 </section>
 
-<section>
-  <h2>What Only CJ Knows</h2>
+<section id="recipe" data-bx-section="Making guide">
+  <h2>What Only CJ Knows</h2><div class="card"><p class="bx-kicker">Local discussion checklist</p><p class="bx-meta">Mark topics you want to cover with Sean. This is not a recipe submission; it stores and sends nothing. Keep actual formulas and commercial details in your private conversation.</p><ul class="bx-steps" data-bx-checklist><li><label><input type="checkbox">Glaze and consistency</label></li><li><label><input type="checkbox">Dough, yield and prep</label></li><li><label><input type="checkbox">Fry process and serving size</label></li><li><label><input type="checkbox">OG flavor builds</label></li><li><label><input type="checkbox">Corrections to the 2017 costings</label></li></ul><p class="bx-progress" data-bx-progress aria-live="polite"></p></div>
   <p>The plan can be re-costed from the outside. The making can't. These are the answers that live with CJ — and they're the difference between beignets that look right and beignets that taste like the original:</p>
   <ul class="ask">
     <li><strong>The glaze.</strong> How he makes it — ratios, consistency, when it goes on. This is the signature.</li>
@@ -92,10 +108,10 @@
   </ul>
 </section>
 
-<section>
+<section id="the-ask" data-bx-section="The ask">
   <h2>The Ask</h2>
   <div class="card hot">
-    <p>CJ — nobody's asking you to run a cart, chase a permit, or move out of Dallas. The operation side is being pitched separately. What this needs from you is the part only you can give: <strong>guide the making.</strong></p>
+    <p>CJ — nobody's asking you to run a cart, chase a permit, or move out of Dallas. The operation side is being discussed separately; no launch or partnership is represented as agreed. What this needs from you is the part only you can give: <strong>guide the making.</strong></p>
     <p style="margin:0">Lock the recipes down with Sean, get the glaze and the process written the way you actually did them, and be the taste standard the revival gets checked against. The day-to-day making in New York will be staffed here separately. And if you'd rather make it yourself, or bring your own people in, that door is wide open too. However deep you want to be in it is your call — but the OG seat is yours, and it's not being offered to anybody else.</p>
   </div>
 </section>
@@ -105,5 +121,6 @@
 </footer>
 
 </div>
+<script defer src="../moe/assets/business-experience.js"></script>
 </body>
 </html>
